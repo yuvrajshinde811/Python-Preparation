@@ -64,4 +64,14 @@ Loops in python
 	need of loop
 	while-loop
 	while loop with else
+	For loop
+	
+
+
+
+
+Tasks
+	Number guessing game
+	calculator
+	banking project
 	
