@@ -67,7 +67,6 @@ Loops in python
 	For loop
 	
 
-
 Tasks
 	Number guessing game
 	calculator
