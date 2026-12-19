@@ -68,8 +68,6 @@ Loops in python
 	
 
 
-
-
 Tasks
 	Number guessing game
 	calculator
