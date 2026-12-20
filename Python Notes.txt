@@ -66,6 +66,9 @@ Loops in python
 	while loop with else
 	For loop
 	
+Strings in python
+
+
 
 Tasks
 	Number guessing game
